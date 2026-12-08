@@ -15,7 +15,7 @@ if /I "%CONFIRM%"=="y" (
   git commit -m "data: monthly update"
   git push
   echo.
-  echo เสร็จแล้ว — เว็บจะอัพเดทใน ~1 นาที ที่ https://pitaknan.github.io/Rh1-BalanceSheet/
+  echo เสร็จแล้ว — เว็บจะอัพเดทใน ~1 นาที ที่ https://healthregion1cfoai.github.io/Rh1-BalanceSheet/
 ) else (
   echo.
   echo ยกเลิก — ไฟล์ยัง staged อยู่ใน git ตรวจสอบเพิ่มเติมได้ตามสบาย
